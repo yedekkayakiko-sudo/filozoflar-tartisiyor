@@ -1,0 +1,14 @@
+# Bağımlılıklar - npm install ile yeniden oluşturulur, GitHub'a yüklenmez
+node_modules/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+
+# Editör ayarları
+.vscode/
+.idea/
+
+# Log dosyaları
+*.log
+npm-debug.log*
